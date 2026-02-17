@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Sheny Cream</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#fdfbf7',
+                            100: '#f9f5eb',
+                            200: '#f3ead6',
+                            300: '#ebdcb8',
+                            400: '#e0c592',
+                            500: '#d4aa69',
+                            600: '#c59051',
+                            700: '#a47342',
+                            800: '#875d3a',
+                            900: '#6f4c33',
+                        },
+                        gold: {
+                            light: '#F2D096',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA8C2C'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Montserrat"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-cream-50 text-gray-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-cream-100"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html"
+                        class="font-serif text-3xl font-bold tracking-widest text-cream-800 hover:text-gold transition-colors">
+                        SHENY
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="index.html"
+                        class="text-sm uppercase tracking-widest font-medium text-gray-600 hover:text-gold transition-colors">Home</a>
+                    <a href="products.html"
+                        class="text-sm uppercase tracking-widest font-medium text-gold-dark transition-colors">Shop</a>
+                    <a href="about.html"
+                        class="text-sm uppercase tracking-widest font-medium text-gray-600 hover:text-gold transition-colors">About</a>
+                    <a href="contact.html"
+                        class="text-sm uppercase tracking-widest font-medium text-gray-600 hover:text-gold transition-colors">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-cream-800 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Panel -->
+        <div class="md:hidden hidden bg-white/95 backdrop-blur-xl absolute w-full border-t border-cream-100 shadow-xl"
+            id="mobile-menu">
+            <div class="px-4 pt-4 pb-6 space-y-2">
+                <a href="index.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-900 hover:bg-cream-50">Home</a>
+                <a href="products.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-900 hover:bg-cream-50">Shop</a>
+                <a href="about.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-900 hover:bg-cream-50">About</a>
+                <a href="contact.html"
+                    class="block px-3 py-3 rounded-md text-base font-medium text-gray-900 hover:bg-cream-50">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-cream-100 pt-32 pb-12 lg:pt-40 lg:pb-20 text-center">
+        <h1 class="text-4xl lg:text-5xl font-serif text-gray-900 mb-4">The Collection</h1>
+        <p class="text-gray-500 font-light max-w-xl mx-auto">Discover our range of premium skincare products designed to
+            nourish, protect, and illuminate.</p>
+    </div>
+
+    <!-- Products Grid -->
+    <section class="py-16 max-w-7xl mx-auto px-6 lg:px-8">
+        <!-- Filters (Mock) -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+            <button
+                class="px-6 py-2 rounded-full bg-cream-800 text-white text-xs uppercase tracking-wider font-semibold shadow-lg">All</button>
+            <button
+                class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 text-xs uppercase tracking-wider font-semibold hover:bg-cream-50 transition-colors">Face</button>
+            <button
+                class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 text-xs uppercase tracking-wider font-semibold hover:bg-cream-50 transition-colors">Body</button>
+            <button
+                class="px-6 py-2 rounded-full bg-white text-gray-600 border border-gray-200 text-xs uppercase tracking-wider font-semibold hover:bg-cream-50 transition-colors">Serums</button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Product 1 -->
+            <div
+                class="bg-white group rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-100">
+                <div class="h-80 bg-cream-50 relative overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80"
+                        alt="Sheny Day Cream"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-white/90 translate-y-full group-hover:translate-y-0 transition-transform duration-300 p-4 text-center">
+                        <button
+                            class="text-sm font-semibold uppercase tracking-widest text-cream-900 hover:text-gold">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-lg font-serif text-gray-900 mb-1">Illuminating Day Cream</h3>
+                    <p class="text-xs text-gray-400 mb-3 uppercase tracking-wider">Hydration & Glow</p>
+                    <span class="block text-cream-600 font-medium mb-4">$89.00</span>
+                    <button
+                        class="w-full border border-gray-900 text-gray-900 py-2 rounded-full text-xs uppercase tracking-wider font-semibold hover:bg-gray-900 hover:text-white transition-colors">Add
+                        to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div
+                class="bg-white group rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-100">
+                <div class="h-80 bg-cream-50 relative overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?auto=format&fit=crop&w=800&q=80"
+                        alt="Sheny Night Cream"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-white/90 translate-y-full group-hover:translate-y-0 transition-transform duration-300 p-4 text-center">
+                        <button
+                            class="text-sm font-semibold uppercase tracking-widest text-cream-900 hover:text-gold">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-lg font-serif text-gray-900 mb-1">Restorative Night Cream</h3>
+                    <p class="text-xs text-gray-400 mb-3 uppercase tracking-wider">Repair & Soothe</p>
+                    <span class="block text-cream-600 font-medium mb-4">$95.00</span>
+                    <button
+                        class="w-full border border-gray-900 text-gray-900 py-2 rounded-full text-xs uppercase tracking-wider font-semibold hover:bg-gray-900 hover:text-white transition-colors">Add
+                        to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div
+                class="bg-white group rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-100">
+                <div class="h-80 bg-cream-50 relative overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&w=800&q=80"
+                        alt="Gold Elixir Serum"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-white/90 translate-y-full group-hover:translate-y-0 transition-transform duration-300 p-4 text-center">
+                        <button
+                            class="text-sm font-semibold uppercase tracking-widest text-cream-900 hover:text-gold">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-lg font-serif text-gray-900 mb-1">Gold Elixir Serum</h3>
+                    <p class="text-xs text-gray-400 mb-3 uppercase tracking-wider">Anti-Aging</p>
+                    <span class="block text-cream-600 font-medium mb-4">$120.00</span>
+                    <button
+                        class="w-full border border-gray-900 text-gray-900 py-2 rounded-full text-xs uppercase tracking-wider font-semibold hover:bg-gray-900 hover:text-white transition-colors">Add
+                        to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div
+                class="bg-white group rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-100">
+                <div class="h-80 bg-cream-50 relative overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80"
+                        alt="Body Butter"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-white/90 translate-y-full group-hover:translate-y-0 transition-transform duration-300 p-4 text-center">
+                        <button
+                            class="text-sm font-semibold uppercase tracking-widest text-cream-900 hover:text-gold">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-lg font-serif text-gray-900 mb-1">Velvet Body Butter</h3>
+                    <p class="text-xs text-gray-400 mb-3 uppercase tracking-wider">Full Body Moisture</p>
+                    <span class="block text-cream-600 font-medium mb-4">$55.00</span>
+                    <button
+                        class="w-full border border-gray-900 text-gray-900 py-2 rounded-full text-xs uppercase tracking-wider font-semibold hover:bg-gray-900 hover:text-white transition-colors">Add
+                        to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div
+                class="bg-white group rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-100">
+                <div class="h-80 bg-cream-50 relative overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1571781535009-536321999b59?auto=format&fit=crop&w=800&q=80"
+                        alt="Eye Cream"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-white/90 translate-y-full group-hover:translate-y-0 transition-transform duration-300 p-4 text-center">
+                        <button
+                            class="text-sm font-semibold uppercase tracking-widest text-cream-900 hover:text-gold">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-lg font-serif text-gray-900 mb-1">Awakening Eye Cream</h3>
+                    <p class="text-xs text-gray-400 mb-3 uppercase tracking-wider">De-puff & Brighten</p>
+                    <span class="block text-cream-600 font-medium mb-4">$65.00</span>
+                    <button
+                        class="w-full border border-gray-900 text-gray-900 py-2 rounded-full text-xs uppercase tracking-wider font-semibold hover:bg-gray-900 hover:text-white transition-colors">Add
+                        to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div
+                class="bg-white group rounded-xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-300 border border-gray-100">
+                <div class="h-80 bg-cream-50 relative overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1556228720-1957be83f707?auto=format&fit=crop&w=800&q=80"
+                        alt="Cleanser"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 bg-white/90 translate-y-full group-hover:translate-y-0 transition-transform duration-300 p-4 text-center">
+                        <button
+                            class="text-sm font-semibold uppercase tracking-widest text-cream-900 hover:text-gold">Quick
+                            View</button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-lg font-serif text-gray-900 mb-1">Purifying Gel Cleanser</h3>
+                    <p class="text-xs text-gray-400 mb-3 uppercase tracking-wider">Gentle Cleanse</p>
+                    <span class="block text-cream-600 font-medium mb-4">$42.00</span>
+                    <button
+                        class="w-full border border-gray-900 text-gray-900 py-2 rounded-full text-xs uppercase tracking-wider font-semibold hover:bg-gray-900 hover:text-white transition-colors">Add
+                        to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <a href="index.html" class="font-serif text-2xl font-bold tracking-widest text-white mb-6 block">SHENY</a>
+            <div class="text-gray-500 text-sm">&copy; 2024 Sheny Cream. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
